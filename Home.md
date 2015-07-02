@@ -12,10 +12,9 @@ Alright, I'm writing a text now, what do you think.
     * this is a sub point
 * this is another main point
 
-    This is a code block
+    This is a code block.
     This is another code block
     myfunction();
-
 
 ------
 
